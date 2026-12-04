@@ -5,14 +5,14 @@
    "nickname": "鎏渊",
    "source": "history",
    "closeLeadCount": 6,
-   "lastFetched": 1796347867217,
+   "lastFetched": 1796391543760,
    "lastApiCount": 0
   },
   "5108371059752839168:current": {
    "nickname": "鎏渊",
    "source": "current",
    "closeLeadCount": 6,
-   "lastFetched": 1796347867217,
+   "lastFetched": 1796391543760,
    "lastApiCount": 13
   }
  },
@@ -242,7 +242,7 @@
    "status": "Partially Closed",
    "updateTime": 1795617432789,
    "leverage": "14",
-   "roi": "0.13637523",
+   "roi": "-0.72681131",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -257,7 +257,7 @@
    "closed": null,
    "avgCost": 1090.40540541,
    "avgClosePrice": 1203.24911969,
-   "closingPnl": 24682.72634008,
+   "closingPnl": 24773.39534008,
    "maxOpenInterest": 1100.0,
    "closedVolume": 850.0,
    "isolated": "Cross",
@@ -265,7 +265,7 @@
    "status": "Partially Closed",
    "updateTime": 1796092053819,
    "leverage": "19",
-   "roi": "0.52431428",
+   "roi": "0.75148018",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -280,7 +280,7 @@
    "closed": null,
    "avgCost": 74393.51492537,
    "avgClosePrice": 71299.82647303,
-   "closingPnl": 708786.29266323,
+   "closingPnl": 708812.97475274,
    "maxOpenInterest": 85.0,
    "closedVolume": 89.0,
    "isolated": "Cross",
@@ -288,7 +288,7 @@
    "status": "Partially Closed",
    "updateTime": 1796299766483,
    "leverage": "49",
-   "roi": "7.22626232",
+   "roi": "7.35511529",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -303,7 +303,7 @@
    "closed": null,
    "avgCost": 1875.14814815,
    "avgClosePrice": 1675.92264591,
-   "closingPnl": 193674.68155977,
+   "closingPnl": 193708.9762485,
    "maxOpenInterest": 850.0,
    "closedVolume": 650.0,
    "isolated": "Cross",
@@ -311,7 +311,7 @@
    "status": "Partially Closed",
    "updateTime": 1796299802550,
    "leverage": "44",
-   "roi": "5.78785425",
+   "roi": "6.02123127",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
