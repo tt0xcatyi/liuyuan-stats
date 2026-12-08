@@ -5,14 +5,14 @@
    "nickname": "鎏渊",
    "source": "history",
    "closeLeadCount": 6,
-   "lastFetched": 1796705206875,
+   "lastFetched": 1796751303381,
    "lastApiCount": 0
   },
   "5108371059752839168:current": {
    "nickname": "鎏渊",
    "source": "current",
    "closeLeadCount": 6,
-   "lastFetched": 1796705206875,
+   "lastFetched": 1796751303381,
    "lastApiCount": 14
   }
  },
@@ -234,7 +234,7 @@
    "closed": null,
    "avgCost": 1090.40540541,
    "avgClosePrice": 1203.24911969,
-   "closingPnl": 25290.5877381,
+   "closingPnl": 25372.12200021,
    "maxOpenInterest": 1100.0,
    "closedVolume": 850.0,
    "isolated": "Cross",
@@ -242,7 +242,7 @@
    "status": "Partially Closed",
    "updateTime": 1796092053819,
    "leverage": "19",
-   "roi": "2.46209429",
+   "roi": "2.83698001",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -257,7 +257,7 @@
    "closed": null,
    "avgCost": 74393.51492537,
    "avgClosePrice": 64669.61811849,
-   "closingPnl": 1351401.51331149,
+   "closingPnl": 1351390.5028884,
    "maxOpenInterest": 85.0,
    "closedVolume": 119.0,
    "isolated": "Cross",
@@ -265,7 +265,7 @@
    "status": "Partially Closed",
    "updateTime": 1796425751820,
    "leverage": "49",
-   "roi": "9.03042869",
+   "roi": "9.05397054",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -280,7 +280,7 @@
    "closed": null,
    "avgCost": 1787.57142857,
    "avgClosePrice": 1512.11977587,
-   "closingPnl": 465014.81671843,
+   "closingPnl": 465012.53419426,
    "maxOpenInterest": 850.0,
    "closedVolume": 1250.0,
    "isolated": "Cross",
@@ -288,7 +288,7 @@
    "status": "Partially Closed",
    "updateTime": 1796632257221,
    "leverage": "44",
-   "roi": "8.42088028",
+   "roi": "8.57602910",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -303,7 +303,7 @@
    "closed": null,
    "avgCost": 759.38687783,
    "avgClosePrice": 1099.0,
-   "closingPnl": -14315.98571435,
+   "closingPnl": -14472.98586434,
    "maxOpenInterest": 2200.0,
    "closedVolume": 10.0,
    "isolated": "Cross",
@@ -311,7 +311,7 @@
    "status": "Partially Closed",
    "updateTime": 1796653806385,
    "leverage": "14",
-   "roi": "-1.30585901",
+   "roi": "-1.82154171",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
