@@ -5,15 +5,15 @@
    "nickname": "鎏渊",
    "source": "history",
    "closeLeadCount": 6,
-   "lastFetched": 1796654173146,
+   "lastFetched": 1796705206875,
    "lastApiCount": 0
   },
   "5108371059752839168:current": {
    "nickname": "鎏渊",
    "source": "current",
    "closeLeadCount": 6,
-   "lastFetched": 1796654173147,
-   "lastApiCount": 13
+   "lastFetched": 1796705206875,
+   "lastApiCount": 14
   }
  },
  "positions": {
@@ -234,7 +234,7 @@
    "closed": null,
    "avgCost": 1090.40540541,
    "avgClosePrice": 1203.24911969,
-   "closingPnl": 25233.31979806,
+   "closingPnl": 25290.5877381,
    "maxOpenInterest": 1100.0,
    "closedVolume": 850.0,
    "isolated": "Cross",
@@ -242,7 +242,7 @@
    "status": "Partially Closed",
    "updateTime": 1796092053819,
    "leverage": "19",
-   "roi": "2.45905844",
+   "roi": "2.46209429",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -257,7 +257,7 @@
    "closed": null,
    "avgCost": 74393.51492537,
    "avgClosePrice": 64669.61811849,
-   "closingPnl": 1351431.67259277,
+   "closingPnl": 1351401.51331149,
    "maxOpenInterest": 85.0,
    "closedVolume": 119.0,
    "isolated": "Cross",
@@ -265,7 +265,7 @@
    "status": "Partially Closed",
    "updateTime": 1796425751820,
    "leverage": "49",
-   "roi": "9.09394704",
+   "roi": "9.03042869",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -280,7 +280,7 @@
    "closed": null,
    "avgCost": 1787.57142857,
    "avgClosePrice": 1512.11977587,
-   "closingPnl": 465046.09368586,
+   "closingPnl": 465014.81671843,
    "maxOpenInterest": 850.0,
    "closedVolume": 1250.0,
    "isolated": "Cross",
@@ -288,7 +288,7 @@
    "status": "Partially Closed",
    "updateTime": 1796632257221,
    "leverage": "44",
-   "roi": "8.36070249",
+   "roi": "8.42088028",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
@@ -303,7 +303,7 @@
    "closed": null,
    "avgCost": 759.38687783,
    "avgClosePrice": 1099.0,
-   "closingPnl": -14233.02548852,
+   "closingPnl": -14315.98571435,
    "maxOpenInterest": 2200.0,
    "closedVolume": 10.0,
    "isolated": "Cross",
@@ -311,10 +311,33 @@
    "status": "Partially Closed",
    "updateTime": 1796653806385,
    "leverage": "14",
-   "roi": "-1.90633918",
+   "roi": "-1.30585901",
    "portfolioId": "5108371059752839168",
    "source": "current",
    "firstArchived": 1796347724553
+  },
+  "5108371059752839168:1175975087199133696": {
+   "id": 1795139109348,
+   "positionId": "1175975087199133696",
+   "index": "0",
+   "symbol": "SNDKUSDT",
+   "type": "UM",
+   "opened": 1795139109348,
+   "closed": 1796654312405,
+   "avgCost": 87.29109141,
+   "avgClosePrice": 89.0,
+   "closingPnl": 18517.80834698,
+   "maxOpenInterest": 12000.31,
+   "closedVolume": 12000.31,
+   "isolated": "Cross",
+   "side": "Long",
+   "status": "All Closed",
+   "updateTime": 1796654312404,
+   "leverage": "19",
+   "roi": "0.33587741",
+   "portfolioId": "5108371059752839168",
+   "source": "current",
+   "firstArchived": 1796705206875
   }
  }
 }
